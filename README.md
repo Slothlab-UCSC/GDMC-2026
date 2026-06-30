@@ -20,7 +20,7 @@ Individual contributions:
 
 ## Outline and Usage
 
-Our works in phases:
+Our generator works in phases:
 
 1. A complete analysis of the given Minecraft region is performed, measuring a wide range of metrics such as slope, elevation, ore density, distance from water, etc.
 2. The settlement is planned as a graph starting with a hub node containing shelter/houses, and inducing needs (sustenance, materials, defense); these needs are met by placing other nodes, which in turn may produce their own needs, etc.
